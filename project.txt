@@ -1,0 +1,1088 @@
+# FINAL PROJECT ASSIGNMENT
+# PROJECT TITLE: TRAVEL & TOUR BOOKING WEBSITE
+
+PROJECT TYPE: Responsive Web Application
+TECHNOLOGIES: HTML5, CSS3, JavaScript
+PROJECT LEVEL: Intermediate to Advanced
+PROJECT DURATION: 15–20 Working Days
+
+============================================================
+1. PROJECT OVERVIEW
+============================================================
+
+Develop a fully responsive and interactive Travel & Tour Booking Website using HTML5, CSS3 and JavaScript.
+
+The main purpose of this project is to develop an online travel platform where customers can explore different tourist destinations, view available tour packages, compare prices, check travel itineraries and submit tour booking requests.
+
+The website should provide an attractive, professional and user-friendly interface that allows customers to search for destinations, select their preferred tour packages, enter traveller details, choose travel dates and calculate the total package cost.
+
+The application should also provide additional functionality such as email booking confirmation, WhatsApp integration, customer enquiry management, booking history and an admin dashboard.
+
+The website must work properly on desktop computers, laptops, tablets and mobile devices.
+
+Students must focus on developing a complete working application rather than creating only static HTML pages.
+
+============================================================
+2. PROJECT OBJECTIVES
+============================================================
+
+The main objectives of this project are:
+
+1. To develop a professional and responsive travel booking website.
+2. To provide an online platform for exploring tourist destinations.
+3. To display domestic and international tour packages.
+4. To implement package searching, filtering and sorting functionality.
+5. To allow customers to submit tour booking requests.
+6. To calculate package prices dynamically using JavaScript.
+7. To implement proper form validation.
+8. To integrate email functionality for booking confirmations.
+9. To integrate WhatsApp for direct customer communication.
+10. To store and retrieve customer booking information.
+11. To develop a customer booking history section.
+12. To develop an admin dashboard for managing packages and bookings.
+13. To implement responsive layouts using CSS Flexbox, Grid and Media Queries.
+14. To demonstrate practical JavaScript concepts through real-world functionality.
+
+============================================================
+3. WEBSITE MODULES AND FUNCTIONAL REQUIREMENTS
+============================================================
+
+MODULE 1: HOME PAGE
+============================================================
+
+Develop an attractive homepage that introduces the travel agency and highlights its services, popular destinations and special tour packages.
+
+The homepage must contain the following sections:
+
+1. HEADER AND NAVIGATION BAR
+
+- Display the company logo and travel agency name.
+- Create a responsive navigation bar.
+- Include the following menu options:
+  Home
+  Destinations
+  Tour Packages
+  About Us
+  Contact Us
+  My Bookings
+  Login
+- Navigation links must redirect users to their respective pages.
+- Implement a responsive hamburger menu for mobile devices.
+- Highlight the currently selected navigation menu.
+
+2. HERO SECTION
+
+- Display an attractive travel-related background image.
+- Add a heading such as "Explore the World with Us".
+- Add a short description about the travel agency.
+- Include an Explore Packages button.
+- Include a Book Your Trip button.
+- Add a destination search section.
+
+3. POPULAR DESTINATIONS
+
+Display at least 6 popular tourist destinations.
+
+Each destination card should contain:
+- Destination image.
+- Destination name.
+- Country or state.
+- Short description.
+- Estimated starting budget.
+- View Details button.
+
+4. FEATURED TOUR PACKAGES
+
+Display at least 6 featured travel packages.
+
+Each package card should contain:
+- Package image.
+- Package name.
+- Destination.
+- Number of days and nights.
+- Price per person.
+- Discount, if available.
+- View Details button.
+- Book Now button.
+
+5. WHY CHOOSE US SECTION
+
+Display reasons why customers should choose the travel agency.
+
+Examples:
+- Affordable Tour Packages.
+- Experienced Travel Guides.
+- Comfortable Accommodation.
+- Easy Booking Process.
+- Customer Support.
+- Customized Travel Plans.
+
+6. CUSTOMER TESTIMONIALS
+
+- Display customer names.
+- Display customer profile images.
+- Display reviews and ratings.
+- Implement a testimonial slider.
+
+7. SPECIAL OFFERS
+
+Display available offers and discounts on selected tour packages.
+
+8. FOOTER SECTION
+
+Include:
+- Company information.
+- Quick navigation links.
+- Contact details.
+- Email address.
+- WhatsApp contact number.
+- Social media links.
+- Copyright information.
+
+JAVASCRIPT REQUIREMENTS:
+
+- Implement mobile navigation toggle.
+- Implement image slider or carousel.
+- Implement destination search.
+- Display popular destinations dynamically.
+- Display featured packages dynamically.
+- Implement newsletter form validation.
+
+------------------------------------------------------------
+
+MODULE 2: DESTINATION EXPLORER
+============================================================
+
+Develop a destination explorer page where customers can explore different tourist destinations.
+
+The website must display at least 10 destinations.
+
+SUGGESTED DESTINATIONS:
+
+1. Goa - India
+2. Manali - India
+3. Kerala - India
+4. Jaipur - India
+5. Kashmir - India
+6. Bali - Indonesia
+7. Dubai - UAE
+8. Singapore - Singapore
+9. Paris - France
+10. Switzerland - Switzerland
+
+FUNCTIONAL REQUIREMENTS:
+
+1. Display destinations in an attractive card layout.
+2. Display destination images.
+3. Display destination name and country.
+4. Display a short destination description.
+5. Display estimated travel budget.
+6. Display best time to visit.
+7. Display popular tourist attractions.
+8. Provide a View Details button.
+9. Provide a Search Destination option.
+10. Provide destination category filters.
+11. Provide sorting options.
+
+SEARCH FUNCTIONALITY:
+
+Users must be able to search destinations using:
+- Destination name.
+- Country.
+- State.
+
+FILTER FUNCTIONALITY:
+
+Provide the following filters:
+- Domestic Destinations.
+- International Destinations.
+- Adventure Destinations.
+- Beach Destinations.
+- Hill Stations.
+- Historical Places.
+
+SORTING FUNCTIONALITY:
+
+Allow users to sort destinations:
+- Alphabetically A to Z.
+- Alphabetically Z to A.
+- Estimated Budget: Low to High.
+- Estimated Budget: High to Low.
+
+JAVASCRIPT REQUIREMENTS:
+
+- Store destination details in JavaScript arrays and objects.
+- Display destination cards dynamically.
+- Implement search functionality.
+- Implement category filtering.
+- Implement sorting functionality.
+- Display a message when no matching destination is found.
+
+------------------------------------------------------------
+
+MODULE 3: TOUR PACKAGE LISTING
+============================================================
+
+Develop a tour package listing page where customers can explore different travel packages.
+
+The website must contain at least 12 tour packages.
+
+PACKAGE CATEGORIES:
+
+1. Domestic Tour Packages.
+2. International Tour Packages.
+3. Honeymoon Packages.
+4. Family Tour Packages.
+5. Adventure Tour Packages.
+6. Weekend Getaways.
+
+EACH PACKAGE MUST CONTAIN:
+
+- Package ID.
+- Package Name.
+- Destination.
+- Package Image.
+- Package Description.
+- Number of Days.
+- Number of Nights.
+- Price Per Adult.
+- Price Per Child.
+- Discount Percentage.
+- Accommodation Details.
+- Transportation Details.
+- Food Availability.
+- Included Activities.
+- Package Category.
+
+FUNCTIONAL REQUIREMENTS:
+
+1. Display all tour packages dynamically.
+2. Provide a search option.
+3. Filter packages by category.
+4. Filter packages by destination.
+5. Filter packages by budget.
+6. Sort packages by price.
+7. Display package duration.
+8. Display discounted prices.
+9. Provide a View Details button.
+10. Provide a Book Now button.
+11. Display an appropriate message if no packages are available.
+
+EXAMPLE PACKAGE DETAILS:
+
+Package Name: Manali Adventure Package
+Destination: Manali, Himachal Pradesh
+Duration: 5 Days / 4 Nights
+Adult Price: Rs. 12,000
+Child Price: Rs. 6,000
+Category: Adventure
+Accommodation: 3-Star Hotel
+Transportation: Private Cab
+Food: Breakfast Included
+
+JAVASCRIPT REQUIREMENTS:
+
+- Use arrays and objects to store package details.
+- Use DOM manipulation to display packages.
+- Implement search and filter functionality.
+- Implement sorting functionality.
+- Calculate discounted package prices.
+- Redirect users to the selected package details page.
+
+------------------------------------------------------------
+
+MODULE 4: PACKAGE DETAILS PAGE
+============================================================
+
+When a customer clicks on a particular tour package, the website must display its complete information.
+
+The package details page must contain:
+
+1. Package name and destination.
+2. Multiple destination images.
+3. Package price per person.
+4. Number of days and nights.
+5. Detailed package description.
+6. Hotel and accommodation information.
+7. Transportation information.
+8. Food availability.
+9. Included services.
+10. Excluded services.
+11. Tourist attractions.
+12. Available activities.
+13. Travel guidelines.
+14. Customer ratings and reviews.
+15. Cancellation policy.
+16. Book This Package button.
+17. WhatsApp Enquiry button.
+
+DAY-WISE ITINERARY:
+
+Display the complete travel schedule.
+
+EXAMPLE:
+
+MANALI ADVENTURE PACKAGE
+
+Day 1:
+- Arrival at Manali.
+- Hotel check-in.
+- Local sightseeing.
+- Overnight stay at hotel.
+
+Day 2:
+- Visit Solang Valley.
+- Enjoy adventure activities.
+- Return to hotel.
+
+Day 3:
+- Visit nearby sightseeing locations.
+- Explore local markets.
+- Overnight stay.
+
+Day 4:
+- Local sightseeing.
+- Shopping and leisure activities.
+
+Day 5:
+- Breakfast.
+- Hotel checkout.
+- Departure.
+
+JAVASCRIPT REQUIREMENTS:
+
+- Display selected package information dynamically.
+- Implement image gallery.
+- Implement itinerary expand and collapse functionality.
+- Display package price.
+- Pass selected package details to the booking page.
+- Generate a WhatsApp enquiry message for the selected package.
+
+------------------------------------------------------------
+
+MODULE 5: TOUR BOOKING SYSTEM
+============================================================
+
+This is one of the most important modules of the project.
+
+Develop a complete tour booking form where customers can select their preferred package and submit their booking requests.
+
+BOOKING FORM FIELDS:
+
+CUSTOMER INFORMATION:
+
+1. Customer Full Name.
+2. Email Address.
+3. Mobile Number.
+4. Alternate Mobile Number (Optional).
+
+TRAVEL INFORMATION:
+
+5. Selected Tour Package.
+6. Destination.
+7. Travel Start Date.
+8. Travel End Date.
+9. Number of Adults.
+10. Number of Children.
+11. Number of Rooms.
+12. Room Type.
+13. Special Requirements.
+
+BOOKING FORM FUNCTIONALITY:
+
+1. Automatically display the selected package.
+2. Allow customers to select travel dates.
+3. Prevent past dates from being selected.
+4. Ensure the end date is after the start date.
+5. Allow customers to select the number of adults.
+6. Allow customers to select the number of children.
+7. Calculate the total booking amount.
+8. Apply discount coupons.
+9. Display the final payable amount.
+10. Validate all mandatory fields.
+11. Generate a unique booking ID.
+12. Display booking summary before submission.
+13. Ask customers to confirm their booking request.
+14. Save booking information in LocalStorage.
+15. Display booking success confirmation.
+
+PACKAGE PRICE CALCULATION:
+
+Example:
+
+Package Name: Manali Adventure Package
+
+Adult Price: Rs. 12,000
+Child Price: Rs. 6,000
+
+Number of Adults: 2
+Number of Children: 1
+
+CALCULATION:
+
+Adult Cost:
+2 x 12,000 = Rs. 24,000
+
+Child Cost:
+1 x 6,000 = Rs. 6,000
+
+Subtotal:
+Rs. 30,000
+
+Discount:
+10% = Rs. 3,000
+
+Final Amount:
+Rs. 27,000
+
+The website must calculate the amount automatically using JavaScript whenever the number of travellers, selected package or discount changes.
+
+BOOKING CONFIRMATION:
+
+After submitting the booking form:
+
+- Generate a unique Booking ID.
+- Display a booking success message.
+- Display customer details.
+- Display selected package details.
+- Display travel dates.
+- Display number of travellers.
+- Display total booking amount.
+- Display booking status as Pending.
+- Provide a View My Bookings button.
+- Provide a Download Booking Summary option.
+
+------------------------------------------------------------
+
+MODULE 6: EMAIL INTEGRATION
+============================================================
+
+Integrate an email service to send booking confirmation emails to customers.
+
+SUGGESTED TECHNOLOGY:
+
+EmailJS or a secure backend email API.
+
+FUNCTIONAL REQUIREMENTS:
+
+1. Collect the customer's email address.
+2. Generate booking confirmation details.
+3. Send an email after successful booking submission.
+4. Include the unique booking ID.
+5. Include customer name.
+6. Include selected package name.
+7. Include destination.
+8. Include travel dates.
+9. Include number of travellers.
+10. Include total booking amount.
+11. Include travel agency contact details.
+
+EXAMPLE EMAIL SUBJECT:
+
+Your Travel Booking Confirmation - Booking ID: TRV1001
+
+EMAIL CONTENT:
+
+Dear Customer,
+
+Thank you for choosing our travel agency.
+
+Your tour booking request has been successfully submitted.
+
+Booking ID: TRV1001
+Package: Manali Adventure Package
+Travel Duration: 5 Days / 4 Nights
+Number of Adults: 2
+Number of Children: 1
+Total Amount: Rs. 27,000
+Booking Status: Pending
+
+Our team will contact you shortly to confirm your booking.
+
+Thank you for choosing us!
+
+Regards,
+Travel Agency Team
+
+IMPORTANT:
+
+The booking email must be sent using an actual email service. Displaying an email success message without successfully sending the email is not sufficient.
+
+------------------------------------------------------------
+
+MODULE 7: WHATSAPP INTEGRATION
+============================================================
+
+Integrate WhatsApp Click-to-Chat functionality so customers can directly communicate with the travel agency.
+
+FUNCTIONAL REQUIREMENTS:
+
+1. Add a floating WhatsApp button on all major pages.
+2. Add a WhatsApp Enquiry button on package details pages.
+3. Add a WhatsApp Contact button on the contact page.
+4. Generate pre-filled WhatsApp messages dynamically.
+5. Include package name in the message.
+6. Include destination in the message.
+7. Include travel dates when available.
+8. Include number of travellers when available.
+9. Allow customers to edit the message before sending.
+
+EXAMPLE WHATSAPP MESSAGE:
+
+Hello,
+
+I am interested in booking your Manali Adventure Package.
+
+Destination: Manali
+Travel Start Date: 15 January 2027
+Travel End Date: 19 January 2027
+Adults: 2
+Children: 1
+
+Please share more details about availability, accommodation and final pricing.
+
+Thank you.
+
+IMPLEMENTATION:
+
+Use the official WhatsApp Click-to-Chat URL format:
+
+https://wa.me/COUNTRYCODEPHONENUMBER?text=ENCODED_MESSAGE
+
+The message should be generated using JavaScript.
+
+Note: WhatsApp opens the chat with a pre-filled message. The customer must manually press the Send button.
+
+------------------------------------------------------------
+
+MODULE 8: MY BOOKINGS
+============================================================
+
+Develop a My Bookings page where customers can view their previously submitted booking requests.
+
+FUNCTIONAL REQUIREMENTS:
+
+1. Display all saved bookings.
+2. Display unique booking ID.
+3. Display customer name.
+4. Display package name.
+5. Display destination.
+6. Display travel start date.
+7. Display travel end date.
+8. Display number of travellers.
+9. Display total booking amount.
+10. Display booking status.
+11. View complete booking details.
+12. Search bookings by booking ID.
+13. Filter bookings by booking status.
+14. Allow customers to request cancellation.
+15. Display booking history.
+
+BOOKING STATUS:
+
+- Pending.
+- Confirmed.
+- Cancelled.
+- Completed.
+
+IMPORTANT:
+
+In the frontend-only version, use LocalStorage for demonstration purposes.
+
+For a real multi-customer booking application, implement customer authentication and database-based booking retrieval.
+
+------------------------------------------------------------
+
+MODULE 9: ABOUT US PAGE
+============================================================
+
+Develop an About Us page to introduce the travel agency.
+
+INFORMATION TO DISPLAY:
+
+1. Company introduction.
+2. Company history.
+3. Company mission.
+4. Company vision.
+5. Services offered.
+6. Why choose our agency?
+7. Team members.
+8. Company achievements.
+9. Customer testimonials.
+10. Contact information.
+
+The page must have an attractive design and responsive layout.
+
+------------------------------------------------------------
+
+MODULE 10: CONTACT US PAGE
+============================================================
+
+Develop a Contact Us page where customers can submit enquiries.
+
+CONTACT FORM FIELDS:
+
+1. Full Name.
+2. Email Address.
+3. Mobile Number.
+4. Subject.
+5. Enquiry Category.
+6. Message.
+
+FUNCTIONAL REQUIREMENTS:
+
+1. Validate all mandatory fields.
+2. Validate email format.
+3. Validate mobile number.
+4. Display appropriate error messages.
+5. Send enquiry details through email integration.
+6. Provide direct WhatsApp contact.
+7. Display company address.
+8. Display contact number.
+9. Display business email.
+10. Embed Google Maps showing the office location.
+11. Display social media links.
+
+------------------------------------------------------------
+
+MODULE 11: LOGIN AND ADMIN DASHBOARD
+============================================================
+
+Develop an admin section where the administrator can manage tour packages and customer booking requests.
+
+ADMIN LOGIN:
+
+Create an admin login interface with:
+
+- Username.
+- Password.
+- Login button.
+- Logout button.
+
+For a frontend demonstration, authentication may use a predefined demo account.
+
+For real deployment, implement secure authentication using a backend or Firebase Authentication.
+
+ADMIN DASHBOARD OVERVIEW:
+
+Display the following summary cards:
+
+1. Total Tour Packages.
+2. Total Destinations.
+3. Total Booking Requests.
+4. Pending Bookings.
+5. Confirmed Bookings.
+6. Cancelled Bookings.
+7. Total Customer Enquiries.
+
+PACKAGE MANAGEMENT:
+
+The admin must be able to:
+
+1. Add new tour packages.
+2. View all packages.
+3. Edit existing packages.
+4. Delete packages.
+5. Update package prices.
+6. Update package duration.
+7. Update package descriptions.
+8. Manage package categories.
+9. Update package images.
+
+BOOKING MANAGEMENT:
+
+The admin must be able to:
+
+1. View all customer bookings.
+2. View complete booking details.
+3. Search bookings by customer name.
+4. Search bookings by booking ID.
+5. Filter bookings by status.
+6. Confirm booking requests.
+7. Cancel booking requests.
+8. Update booking status.
+9. View customer contact information.
+10. Export booking details to CSV.
+
+CUSTOMER ENQUIRY MANAGEMENT:
+
+1. View customer enquiries.
+2. Search enquiries.
+3. View customer contact details.
+4. Update enquiry status.
+5. Mark enquiries as Resolved.
+
+REPORTS AND ANALYTICS:
+
+Display charts and reports for:
+
+1. Monthly booking requests.
+2. Popular tour destinations.
+3. Most booked packages.
+4. Booking status distribution.
+5. Monthly enquiry reports.
+
+Use Chart.js for graphical reports.
+
+============================================================
+4. RESPONSIVE DESIGN REQUIREMENTS
+============================================================
+
+The complete website must be responsive.
+
+DESKTOP VIEW:
+- Professional navigation bar.
+- Multi-column package layouts.
+- Large destination images.
+- Proper spacing and alignment.
+- Dashboard with multiple summary cards.
+
+TABLET VIEW:
+- Adjusted card layouts.
+- Responsive navigation.
+- Proper image resizing.
+- Two-column layouts wherever suitable.
+
+MOBILE VIEW:
+- Hamburger navigation menu.
+- Single-column package cards.
+- Mobile-friendly booking forms.
+- Readable font sizes.
+- Properly sized buttons.
+- No horizontal scrolling.
+- WhatsApp floating button.
+- Responsive admin dashboard.
+
+CSS REQUIREMENTS:
+
+Students must use:
+- CSS Flexbox.
+- CSS Grid.
+- Media Queries.
+- CSS Variables.
+- Hover Effects.
+- Transitions.
+- Responsive Units.
+- Proper Typography.
+- Reusable CSS Classes.
+
+============================================================
+5. JAVASCRIPT TECHNICAL REQUIREMENTS
+============================================================
+
+Students must demonstrate the following JavaScript concepts throughout the project.
+
+1. Variables and Data Types.
+2. Operators.
+3. Conditional Statements.
+4. Loops.
+5. Functions.
+6. Arrow Functions.
+7. Arrays.
+8. Objects.
+9. Array Methods:
+   - map()
+   - filter()
+   - find()
+   - reduce()
+   - sort()
+10. DOM Manipulation.
+11. Event Handling.
+12. Form Validation.
+13. String Methods.
+14. Date Object.
+15. LocalStorage.
+16. JSON.stringify().
+17. JSON.parse().
+18. Template Literals.
+19. ES6 Features.
+20. Fetch API (Optional).
+21. Promises and Async/Await (Optional).
+
+============================================================
+6. LOCALSTORAGE REQUIREMENTS
+============================================================
+
+Use LocalStorage to save and retrieve application data.
+
+Suggested LocalStorage Keys:
+
+1. travelPackages
+2. travelBookings
+3. customerEnquiries
+4. newsletterSubscribers
+5. currentUser
+
+FUNCTIONAL REQUIREMENTS:
+
+- Save booking information.
+- Retrieve saved bookings.
+- Update booking status.
+- Delete cancelled demo bookings.
+- Save admin-added packages.
+- Retrieve package information.
+- Maintain booking history.
+- Display stored information after page refresh.
+
+IMPORTANT:
+
+LocalStorage is browser-specific and does not provide secure shared storage. Do not store real passwords, payment details or sensitive customer information in LocalStorage.
+
+============================================================
+7. SUGGESTED WEBSITE PAGES
+============================================================
+
+Students must create the following pages:
+
+1. index.html - Home Page
+2. destinations.html - Destination Explorer
+3. packages.html - Tour Package Listing
+4. package-details.html - Package Details
+5. booking.html - Tour Booking
+6. my-bookings.html - My Bookings
+7. about.html - About Us
+8. contact.html - Contact Us
+9. login.html - Admin Login
+10. admin.html - Admin Dashboard
+
+============================================================
+8. SUGGESTED PROJECT FOLDER STRUCTURE
+============================================================
+
+TravelBookingWebsite/
+
+    index.html
+    destinations.html
+    packages.html
+    package-details.html
+    booking.html
+    my-bookings.html
+    about.html
+    contact.html
+    login.html
+    admin.html
+
+    css/
+        style.css
+        responsive.css
+        admin.css
+
+    js/
+        main.js
+        destinations.js
+        packages.js
+        package-details.js
+        booking.js
+        validation.js
+        email.js
+        whatsapp.js
+        my-bookings.js
+        admin.js
+
+    images/
+        logo.png
+        destinations/
+        packages/
+        gallery/
+        team/
+
+    README.md
+
+Students may create additional files wherever required.
+
+============================================================
+9. PROJECT TESTING REQUIREMENTS
+============================================================
+
+Students must test the following functionalities before final submission.
+
+1. All navigation links must work.
+2. All pages must load properly.
+3. Website must be responsive.
+4. Search functionality must work.
+5. Package filters must work.
+6. Sorting functionality must work.
+7. Package details must display correctly.
+8. Booking form must validate customer details.
+9. Past travel dates must not be accepted.
+10. End date must be after start date.
+11. Package price must calculate correctly.
+12. Discount must calculate correctly.
+13. Booking ID must be generated.
+14. Booking details must be saved.
+15. Saved bookings must remain available after refresh.
+16. Email integration must send an actual email.
+17. WhatsApp integration must open the correct chat.
+18. Admin must be able to view bookings.
+19. Admin must be able to update booking status.
+20. No broken images or non-functional buttons should remain.
+
+============================================================
+10. PROJECT DELIVERABLES
+============================================================
+
+Students must submit the following:
+
+1. Complete project source code.
+2. All HTML files.
+3. All CSS files.
+4. All JavaScript files.
+5. Images and other required assets.
+6. Project folder in proper structure.
+7. Project documentation in PDF format.
+8. Screenshots of all website pages.
+9. Screenshots of responsive mobile view.
+10. List of implemented functionalities.
+11. JavaScript concepts used.
+12. Test cases and their results.
+13. Email integration demonstration.
+14. WhatsApp integration demonstration.
+15. Admin dashboard demonstration.
+16. Live website link, if hosted.
+17. Final project presentation.
+
+============================================================
+11. PROJECT EVALUATION CRITERIA
+============================================================
+
+TOTAL MARKS: 100
+
+1. HTML Structure and Semantic Elements - 10 Marks
+2. CSS Styling and UI/UX Design - 15 Marks
+3. Responsive Website Design - 15 Marks
+4. JavaScript Functionality - 20 Marks
+5. Booking Form and Price Calculation - 10 Marks
+6. LocalStorage Implementation - 10 Marks
+7. Email and WhatsApp Integration - 10 Marks
+8. Admin Dashboard - 5 Marks
+9. Project Demonstration and Explanation - 5 Marks
+
+TOTAL: 100 MARKS
+
+============================================================
+12. PROJECT DEVELOPMENT TIMELINE
+============================================================
+
+DAY 1:
+Project planning, requirement analysis and UI design.
+
+DAY 2:
+Create HTML structure and navigation bar.
+
+DAY 3:
+Implement CSS styling and responsive layouts.
+
+DAY 4:
+Develop Home Page.
+
+DAY 5:
+Develop Destination Explorer.
+
+DAY 6:
+Develop Tour Package Listing.
+
+DAY 7:
+Develop Package Details Page.
+
+DAY 8:
+Develop Tour Booking Form.
+
+DAY 9:
+Implement JavaScript price calculation and validation.
+
+DAY 10:
+Implement LocalStorage functionality.
+
+DAY 11:
+Implement Email and WhatsApp Integration.
+
+DAY 12:
+Develop My Bookings and Contact Us pages.
+
+DAY 13:
+Develop Admin Dashboard.
+
+DAY 14:
+Implement package management and booking management.
+
+DAY 15:
+Testing, debugging and responsive design verification.
+
+DAY 16–20:
+Final improvements, documentation, project demonstration and submission.
+
+============================================================
+13. IMPORTANT PROJECT INSTRUCTIONS
+============================================================
+
+1. Students must develop the project using HTML5, CSS3 and JavaScript.
+2. The website must be fully responsive.
+3. Students must not submit only static HTML pages.
+4. Every button must perform its intended functionality.
+5. Every navigation link must work correctly.
+6. All forms must have proper validation.
+7. Package details must be displayed dynamically.
+8. Booking prices must be calculated using JavaScript.
+9. Booking information must be saved using LocalStorage.
+10. Email integration must be functional.
+11. WhatsApp integration must be functional.
+12. Admin dashboard must display actual saved demo booking information.
+13. Students must use proper coding standards.
+14. Students must maintain a proper project folder structure.
+15. Students must not copy another student's complete project.
+16. Students must be able to explain every functionality implemented.
+17. Students must demonstrate the complete booking workflow during the final presentation.
+
+IMPORTANT TECHNICAL NOTE:
+
+This assignment is designed as a frontend project. LocalStorage can be used for a single-browser demonstration. For a production-level application with multiple customers, shared bookings, secure login, real payment processing and centralized admin management, a backend and database are required.
+
+EmailJS or a backend email service can be used for actual email delivery. WhatsApp Click-to-Chat can be used for customer communication. Any payment gateway integration must use a test or sandbox environment unless separately authorized.
+
+============================================================
+14. EXPECTED FINAL PROJECT OUTPUT
+============================================================
+
+The final project should function like a professional online travel agency website.
+
+CUSTOMER WORKFLOW:
+
+1. Customer opens the website.
+2. Customer explores available destinations.
+3. Customer views tour packages.
+4. Customer selects a preferred package.
+5. Customer checks package details and itinerary.
+6. Customer clicks Book Now.
+7. Customer enters personal and travel details.
+8. Website calculates the total package amount.
+9. Customer reviews the booking summary.
+10. Customer submits the booking request.
+11. Website generates a unique booking ID.
+12. Booking information is saved.
+13. Customer receives a confirmation email.
+14. Customer can contact the travel agency through WhatsApp.
+15. Customer can view the booking under My Bookings.
+
+ADMIN WORKFLOW:
+
+1. Admin logs into the dashboard.
+2. Admin views booking statistics.
+3. Admin views customer booking requests.
+4. Admin checks booking details.
+5. Admin confirms or cancels booking requests.
+6. Admin updates booking status.
+7. Admin manages tour packages.
+8. Admin views customer enquiries.
+9. Admin generates booking reports.
+
+FINAL EXPECTATION:
+
+The submitted project must be a complete, attractive, responsive and functional Travel & Tour Booking Website.
+
+The primary focus should be on user experience, responsive design, JavaScript functionality, dynamic package management, booking calculations, LocalStorage, email integration and WhatsApp communication.
+
+Students must be prepared to demonstrate and explain the complete application during the final project presentation.
+
+============================================================
+END OF PROJECT ASSIGNMENT
+============================================================

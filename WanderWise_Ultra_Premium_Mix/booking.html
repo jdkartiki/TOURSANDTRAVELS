@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="WanderWise Travel and Tour Booking">
+    <title>Book Your Trip | WanderWise Travel</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/ultra-premium.css">
+</head>
+
+<body>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <div class="eyebrow">One step closer</div>
+                <h1>Request your booking</h1>
+                <p>Share your travel details and review your estimated package cost.</p>
+            </div>
+        </section>
+        <section class="section">
+            <div class="container">
+                <div id="bookingSuccess"></div>
+                <form class="form-card" id="bookingForm">
+                    <h2>Traveller details</h2>
+                    <p class="muted">Fields marked * are required.</p>
+                    <div class="form-grid">
+                        <div class="field"><label>Full name *</label><input id="fullName" required maxlength="80"
+                                placeholder="Your full name"></div>
+                        <div class="field"><label>Email address *</label><input id="email" type="email" required
+                                placeholder="name@example.com"></div>
+                        <div class="field"><label>Mobile number *</label><input id="mobile" type="tel" required
+                                pattern="[0-9+ ()-]{10,16}" placeholder="+91 95270 82408"></div>
+                        <div class="field"><label>Selected package *</label><select id="selectedPackage"
+                                required></select></div>
+                        <div class="field"><label>Travel start date *</label><input id="startDate" type="date" required>
+                        </div>
+                        <div class="field"><label>Travel end date *</label><input id="endDate" type="date" required>
+                        </div>
+                        <div class="field"><label>Adults *</label><input id="adults" type="number" min="1" max="20"
+                                value="2" required></div>
+                        <div class="field"><label>Children</label><input id="children" type="number" min="0" max="20"
+                                value="0"></div>
+                        <div class="field"><label>Number of rooms</label><input id="rooms" type="number" min="1"
+                                max="10" value="1"></div>
+                        <div class="field"><label>Room type</label><select id="roomType">
+                                <option>Standard</option>
+                                <option>Deluxe</option>
+                                <option>Family</option>
+                            </select></div>
+                        <div class="field"><label>Discount coupon</label><input id="coupon" placeholder="Try TRAVEL5">
+                        </div>
+                        <div class="field full"><label>Special requirements</label><textarea id="requirements"
+                                placeholder="Any preferences or special requests?"></textarea></div>
+                    </div>
+                    <div class="summary">
+                        <h3>Estimated booking summary</h3>
+                        <div class="summary-row"><span>Subtotal</span><b id="calcSubtotal">₹0</b></div>
+                        <div class="summary-row"><span>Discount</span><b id="calcDiscount">0%</b></div>
+                        <div class="summary-row"><span>Estimated total</span><b id="calcTotal">₹0</b></div>
+                        <p class="small-note">Coupon code TRAVEL5 adds 5% discount. Final amount and availability will
+                            be confirmed by the travel team.</p>
+                    </div><button class="btn btn-primary" type="submit">Submit Booking Request →</button>
+                </form>
+            </div>
+        </section>
+    </main>
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/ultra-premium.js"></script>
+</body>
+
+</html>
